@@ -204,6 +204,7 @@ KK_WORKAROUND_6 and KK_WORKAROUND_17 leading to compiler crashes in tests:
 
 | Log:
 | 2026-05-14: Workaround implemented
+| 2026-11-05: Workaround disabled on M3+
 | 2026-11-17: Swapped conditional so that the true value is last
 
 KK_WORKAROUND_9
