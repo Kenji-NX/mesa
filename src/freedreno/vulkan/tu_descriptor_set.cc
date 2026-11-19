@@ -703,6 +703,7 @@ tu_descriptor_set_create(struct tu_device *device,
       if (!pool->host_memory_base) {
          VkResult result = tu_descriptor_pool_heap_alloc(pool, set->size, &set->offset);
          if (result != VK_SUCCESS) {
+            uint32_t size = set->size;
             vk_object_free(&device->vk, NULL, set);
             return result;
          }
